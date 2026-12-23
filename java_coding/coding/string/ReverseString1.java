@@ -1,4 +1,4 @@
-package coding;
+package coding.string;
 
 public class ReverseString1 {
     // Reverse a string without using built-in reverse methods

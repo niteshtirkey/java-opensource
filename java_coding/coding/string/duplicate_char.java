@@ -1,7 +1,7 @@
-package coding;
+package coding.string;
 
 import java.util.*;
-
+//Q3. Find duplicate characters in a string
 public class duplicate_char {
     public static void main(String[] args){
       String str = "Programming";
